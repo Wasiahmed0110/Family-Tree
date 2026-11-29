@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 20% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 20% 12%;
+    --primary: 245 58% 51%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 20% 12%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 220 14% 94%;
+    --accent-foreground: 222 20% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 88%;
+    --input: 220 13% 88%;
+    --ring: 245 58% 51%;
+    --radius: 0.75rem;
+    --male: 210 80% 56%;
+    --female: 335 75% 60%;
+    /* relation line colours */
+    --rel-immediate: 142 71% 36%;
+    --rel-extended: 24 92% 50%;
+    --rel-cousin: 221 83% 53%;
+    --rel-distant: 268 75% 56%;
+    --rel-inlaw: 330 80% 52%;
+    --rel-unrelated: 220 9% 62%;
+  }
+
+  .dark {
+    --background: 222 25% 8%;
+    --foreground: 220 14% 92%;
+    --card: 222 22% 11%;
+    --card-foreground: 220 14% 92%;
+    --primary: 245 70% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 18% 16%;
+    --secondary-foreground: 220 14% 92%;
+    --muted: 222 18% 16%;
+    --muted-foreground: 220 9% 62%;
+    --accent: 222 18% 18%;
+    --accent-foreground: 220 14% 92%;
+    --destructive: 0 63% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 222 16% 20%;
+    --input: 222 16% 20%;
+    --ring: 245 70% 65%;
+    --male: 210 80% 62%;
+    --female: 335 70% 66%;
+    --rel-immediate: 142 65% 50%;
+    --rel-extended: 27 95% 60%;
+    --rel-cousin: 213 94% 68%;
+    --rel-distant: 266 90% 74%;
+    --rel-inlaw: 330 85% 68%;
+    --rel-unrelated: 220 9% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.tree-canvas {
+  cursor: grab;
+}
+.tree-canvas:active {
+  cursor: grabbing;
+}
